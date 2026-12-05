@@ -10,11 +10,18 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. HENRI BARBUSSE, NR.44-46, ET.1 |
 | Website | [https://www.frequentis.com](https://www.frequentis.com) |
 | Careers | [https://jobs.frequentis.com](https://jobs.frequentis.com) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
-## Current Job Listings (3)
+## Current Job Listings (4)
 
-_Generated: 2026-12-04T06:34:36.179Z_
+_Generated: 2026-12-05T14:53:26.067Z_
+
+### Talent Acquisition and Employer Branding Specialist – Fixed-term (1 year)
+
+- **URL:** [https://jobs.frequentis.com/careers/JobDetail/ROU-Talent-Acquisition-and-Employer-Branding-Specialist-Fixed-term-1-year/3738](https://jobs.frequentis.com/careers/JobDetail/ROU-Talent-Acquisition-and-Employer-Branding-Specialist-Fixed-term-1-year/3738)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
 
 ### Service Security Architect
 
