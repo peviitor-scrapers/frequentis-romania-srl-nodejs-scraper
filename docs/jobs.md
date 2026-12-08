@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. HENRI BARBUSSE, NR.44-46, ET.1 |
 | Website | [https://www.frequentis.com](https://www.frequentis.com) |
 | Careers | [https://jobs.frequentis.com](https://jobs.frequentis.com) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-07T17:51:54.111Z_
+_Generated: 2026-12-08T17:26:29.336Z_
 
 ### Talent Acquisition and Employer Branding Specialist – Fixed-term (1 year)
 
