@@ -7,14 +7,14 @@
 | CIF | 25475641 |
 | Brand | FREQUENTIS |
 | Status | activ |
-| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. HENRI BARBUSSE, NR.44-46, ET.1 |
+| Location | Cluj-Napoca |
 | Website | [https://www.frequentis.com](https://www.frequentis.com) |
 | Careers | [https://jobs.frequentis.com](https://jobs.frequentis.com) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-17T12:03:51.200Z_
+_Generated: 2026-12-18T11:45:36.528Z_
 
 ### Talent Acquisition and Employer Branding Specialist – Fixed-term (1 year)
 
