@@ -7,20 +7,21 @@
 | CIF | 25475641 |
 | Brand | FREQUENTIS |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. HENRI BARBUSSE, NR.44-46, ET.1 |
 | Website | [https://www.frequentis.com](https://www.frequentis.com) |
 | Careers | [https://jobs.frequentis.com](https://jobs.frequentis.com) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-18T11:45:36.528Z_
+_Generated: 2026-12-19T11:13:45.612Z_
 
-### Talent Acquisition and Employer Branding Specialist – Fixed-term (1 year)
+### Software developer C++  -  smartVISION
 
-- **URL:** [https://jobs.frequentis.com/careers/JobDetail/ROU-Talent-Acquisition-and-Employer-Branding-Specialist-Fixed-term-1-year/3738](https://jobs.frequentis.com/careers/JobDetail/ROU-Talent-Acquisition-and-Employer-Branding-Specialist-Fixed-term-1-year/3738)
-- **Work Mode:** on-site
+- **URL:** [https://jobs.frequentis.com/careers/JobDetail/ROU-Software-developer-C-smartVISION/3756](https://jobs.frequentis.com/careers/JobDetail/ROU-Software-developer-C-smartVISION/3756)
+- **Work Mode:** remote
 - **Location:** Cluj-Napoca
+- **Tags:** java, c++, docker, kubernetes, linux, scrum
 - **Status:** scraped
 
 ### Service Security Architect
