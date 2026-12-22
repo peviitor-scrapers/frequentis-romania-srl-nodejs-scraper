@@ -7,14 +7,14 @@
 | CIF | 25475641 |
 | Brand | FREQUENTIS |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. HENRI BARBUSSE, NR.44-46, ET.1 |
 | Website | [https://www.frequentis.com](https://www.frequentis.com) |
 | Careers | [https://jobs.frequentis.com](https://jobs.frequentis.com) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-21T13:48:32.137Z_
+_Generated: 2026-12-22T13:10:56.403Z_
 
 ### Software developer C++  -  smartVISION
 
